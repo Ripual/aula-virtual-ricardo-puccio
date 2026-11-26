@@ -3,7 +3,7 @@
   "cleanUrls": false,
   "trailingSlash": true,
   "proxy": {
-    "entrypoint": "proxy.mjs",
+    "entrypoint": "proxy.js",
     "matcher": [
       "/sesion-1/:path*",
       "/sesion-2/:path*",

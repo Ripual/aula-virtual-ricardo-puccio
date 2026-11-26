@@ -30,7 +30,7 @@ function authCookie(course,secret,now,secure=true){
 function json(data,status=200,extra={}){return new Response(JSON.stringify(data),{status,headers:{...NO_CACHE,'Content-Type':'application/json; charset=utf-8',...extra}})}
 function redirect(url){return new Response(null,{status:303,headers:{...NO_CACHE,Location:url}})}
 export async function handleRequest(request,env,passThrough,now=Math.floor(Date.now()/1000)){
- const url=new URL(request.url);const path=url.pathname;
+ const url=new URL(request.url);const path=url.pathname.replace(/\/+$/, '')||'/';
  const secret=env.SESSION_SIGNING_KEY||'';
  if(path==='/api/estado-acceso')return json({curso:getSession(request,secret,now)});
  if(path==='/api/salir'){

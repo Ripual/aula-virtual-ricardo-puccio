@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html data-layout-active="16x9" data-layout-mode="auto" data-theme="light" lang="es">
+<head><meta name="tesoreria-build" content="IPN-S2-V5-visor-original-IBP-laboratorio-calculos-2026-11-23">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Programa interactivo de Conversión de Tasas y Cronogramas de Pagos, Sesión 2 de Asistente de Tesorería, Instituto Peruano de Negocios" name="description"/>
+<title>Asistente de Tesorería · Sesión 2 · Conversión de Tasas y Cronogramas de Pagos</title>
+<link href="styles.css" rel="stylesheet"/>
+<link href="glosario.css" rel="stylesheet"/>
+<style id="aula-back-nav">.aula-back-link{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:1px solid rgba(159,223,242,.75);background:#12496c;color:#fff;border-radius:9px;padding:9px 12px;font:800 13px Arial,sans-serif;white-space:nowrap}.aula-back-link:hover,.aula-back-link:focus-visible{background:#0c6385;color:#fff}@media(max-width:760px){.aula-back-link{position:fixed;right:12px;bottom:14px;z-index:120;border:2px solid #a0dcec;box-shadow:0 3px 12px rgba(0,0,0,.25);padding:10px 12px}}</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+<div class="app-shell">
+<header class="topbar">
+<div class="brand">
+<img alt="Instituto Peruano de Negocios" src="recursos/imagenes/logo-ipn.png"/>
+<div><span>ASISTENTE DE TESORERÍA</span><strong>Sesión 2 · Conversión de Tasas y Cronogramas de Pagos</strong></div>
+</div>
+<a class="aula-back-link" href="/?curso=tesoreria" title="Volver al Aula Virtual y elegir otra sesión">← Volver al Aula</a>
+<div aria-label="Controles del programa" class="utility">
+<div class="layout-control compact-layout-control" title="Ajuste de pantalla">
+<span>Pantalla</span>
+<select aria-label="Formato de pantalla" id="layoutSelect">
+<option value="auto">Automático</option>
+<option value="16x9">16:9</option>
+<option value="4x3">4:3</option>
+<option value="normal">Normal</option>
+</select>
+</div>
+<button class="icon-btn" data-glossary-open="Interés compuesto" title="Consultar glosario de tasas">📖</button>
+<button class="icon-btn" id="themeBtn" title="Modo claro u oscuro">◐</button>
+<button class="icon-btn" id="fontMinus" title="Reducir texto">A−</button>
+<button class="icon-btn" id="fontPlus" title="Aumentar texto">A+</button>
+<button aria-pressed="true" class="icon-btn" id="soundBtn" title="Sonidos">🔊</button>
+<button class="icon-btn" id="fullBtn" title="Pantalla completa">⛶</button>
+<button class="icon-btn menu-btn" id="menuBtn" title="Menú">☰</button>
+</div>
+</header>
+<nav aria-label="Ruta de aprendizaje" class="main-nav" id="mainNav">
+<button class="nav-item active" data-go="inicio"><span>01</span>Inicio</button>
+<button class="nav-item" data-go="conceptos"><span>02</span>Conceptos</button>
+<button class="nav-item" data-go="simulador">03 Laboratorio</button>
+
+<button class="nav-item" data-go="comprobacion"><span>04</span>Comprobación</button>
+<button class="nav-item" data-go="recursos"><span>05</span>Recursos</button>
+<button class="nav-item" data-go="cierre"><span>06</span>Cierre</button>
+</nav>
+<main id="main" tabindex="-1">
+<section aria-labelledby="homeTitle" class="section active" id="inicio">
+<div class="hero">
+<div class="hero-copy"><p class="eyebrow">INSTITUTO PERUANO DE NEGOCIOS · SESIÓN 2</p>
+<h1 id="homeTitle">Conversión de Tasas y Cronogramas de Pagos</h1>
+<p class="lead">¿Por qué dos tasas parecidas producen resultados diferentes?</p>
+<p>Calcularás interés simple y compuesto, convertirás tasas y aprenderás a interpretar los resultados antes de decidir.</p>
+<div class="hero-actions"><button class="btn primary" data-open-resource="video-main">▶ Ver video de apertura</button><button class="btn secondary" data-go="conceptos">Comenzar la ruta →</button></div>
+<div class="author"><span>Elaborado por</span><strong>Mg. Ricardo Puccio Alvarado</strong></div></div>
+<div aria-label="Diapositiva de apertura de conversión de tasas y cronogramas" class="hero-ppt-panel">
+<button aria-label="Ampliar diapositiva Conversión de Tasas y Cronogramas de Pagos" class="hero-ppt-image" data-home-ppt="" type="button">
+<img alt="Diapositiva de apertura Conversión de Tasas y Cronogramas de Pagos" src="assets/ppt/slide-02.jpg"/>
+</button>
+<div class="hero-ppt-caption">
+<div><span>PPT DE APERTURA</span><strong>Conversión de Tasas y Cronogramas de Pagos</strong></div>
+<div class="inline-slide-tools compact">
+<button data-home-slide-speech="read" type="button">▶ Leer</button>
+<button data-home-slide-speech="explain" type="button">💡 Explicar</button>
+<button data-speech="pause" type="button">Ⅱ</button>
+<button data-speech="resume" type="button">↻</button>
+<button data-speech="stop" type="button">■</button>
+</div>
+</div>
+</div>
+</div>
+<article class="screen-setup-card">
+<div>
+<p class="eyebrow">Ajuste para el aula</p>
+<h2>Haz que el programa se adapte a la pantalla o al proyector</h2>
+<p>Automático detecta la proporción disponible. Si una computadora entrega una señal más cuadrada, puedes forzar 4:3 sin estirar ni recortar recursos.</p>
+</div>
+<div class="layout-buttons" id="layoutButtons">
+<button data-layout-choice="auto">Automático</button>
+<button data-layout-choice="16x9">16:9</button>
+<button data-layout-choice="4x3">4:3</button>
+<button data-layout-choice="normal">Normal</button>
+</div>
+<div class="layout-status" id="layoutStatus"></div>
+</article>
+<article class="opening-card"><div><p class="eyebrow">Pregunta de apertura</p><h2>Una entidad propone una tasa del 3 % mensual. ¿Qué información debes confirmar antes de comparar su costo?</h2><p>Registra tu respuesta inicial. No se revelará la solución hasta el cierre de la sesión.</p></div><div class="intro-question" id="introQuestion"></div></article>
+<div class="route-grid">
+<article><span>1</span><h3>Aprende</h3><p>Estudia seis tarjetas sobre tasas y sus ejemplos numéricos.</p></article>
+<article><span>2</span><h3>Analiza</h3><p>Modifica tasas, capitales y plazos; interpreta cada resultado.</p></article>
+<article><span>3</span><h3>Decide</h3><p>Evalúa cinco misiones con decisiones de tesorería.</p></article>
+<article><span>4</span><h3>Comprueba</h3><p>Realiza la comprobación individual y revisa tu aprendizaje.</p></article>
+</div>
+</section>
+<section aria-labelledby="conceptTitle" class="section" hidden="" id="conceptos">
+<div class="section-head">
+<div><p class="eyebrow">Primero comprendo</p><h1 id="conceptTitle">Seis conceptos para comparar tasas y cronogramas</h1><p>Abre cada tarjeta mejorada: primero explicación y diapositiva, después botón «Ver pregunta». Dos intentos y Ruta correcta.</p></div>
+<div class="badge"><strong id="conceptProgress">0/6</strong><span>comprobadas</span></div>
+</div>
+<div class="concept-grid" id="conceptGrid"></div>
+<div class="treasury-media-index" id="treasuryMediaIndex" aria-label="Microvideos de la sesión">
+ <h3>🎬 Tres microvideos de refuerzo · 3 de 3</h3>
+ <p>Los videos se trabajan también en las tarjetas y misiones correspondientes. Puedes acceder a cualquiera desde aquí.</p>
+ <div class="treasury-media-items">
+ <div class="micro-track"><img src="assets/thumbs/video-riesgo.jpg" alt="Miniatura video sobre interés simple y compuesto"><div><strong>Video 1 · Interés simple y compuesto</strong><small>Concepto 2 · Régimen de interés</small></div><button class="btn secondary" type="button" data-play-session-video="video-risk">▶ Abrir</button></div>
+ <div class="micro-track"><img src="assets/thumbs/video-oac.jpg" alt="Miniatura video sobre tasas nominal y efectiva"><div><strong>Video 2 · Tasas nominal y efectiva</strong><small>Concepto 4 · Tasas equivalentes</small></div><button class="btn secondary" type="button" data-play-session-video="video-oac">▶ Abrir</button></div>
+ <div class="micro-track"><img src="assets/thumbs/video-crono.jpg" alt="Miniatura video sobre herramientas"><div><strong>Video 3 · Herramientas y riesgos</strong><small>Concepto 6 · Financiamiento y control</small></div><button class="btn secondary" type="button" data-play-session-video="video-crono">▶ Abrir</button></div>
+ </div>
+</div>
+<div class="treasury-audio-index" aria-label="Fragmentos del podcast distribuidos entre conceptos">
+ <h3>🎧 Tres extractos de audio en Conceptos · cuarto extracto en Laboratorio</h3>
+ <div class="treasury-audio-grid">
+  <div><label>Concepto 1 · Audio 1</label><audio controls preload="none" aria-label="Podcast fragmento 1"><source src="recursos/media/podcast_fragmento_01.m4a" type="audio/mp4"></audio></div>
+  <div><label>Concepto 3 · Audio 2</label><audio controls preload="none" aria-label="Podcast fragmento 2"><source src="recursos/media/podcast_fragmento_02.m4a" type="audio/mp4"></audio></div>
+  <div><label>Concepto 5 · Audio 3</label><audio controls preload="none" aria-label="Podcast fragmento 3"><source src="recursos/media/podcast_fragmento_03.m4a" type="audio/mp4"></audio></div>
+ </div>
+</div>
+<div class="section-footer"><button class="btn secondary" data-go="inicio">← Inicio</button><button class="btn primary" data-go="simulador">Ir al Laboratorio →</button></div>
+</section>
+<section aria-labelledby="simTitle" class="section" hidden="" id="simulador">
+<div class="section-head">
+<div><p class="eyebrow">Laboratorio · Ejercicios de tasas · Sesión 2</p><h1 id="simTitle">Laboratorio de tasas, escenarios y cronogramas</h1><p>Calcula, compara y explica resultados en cinco misiones con fórmulas manuales, Excel y calculadora.</p></div>
+<div class="badge"><strong id="simProgress">0/5</strong><span>misiones</span></div>
+</div>
+<div class="sim-toolbar sticky-tools"><button class="btn secondary" id="showCaseBtn">▣ Ver datos de la PPT</button><button class="btn secondary" data-glossary-open="Interés compuesto">📖 Glosario</button><button class="btn secondary" id="openReportBtn">ƒx Laboratorio de escenarios</button><button class="btn ghost" id="resetSimBtn">↺ Reiniciar laboratorio</button></div>
+<div class="sim-instructions audit"><div><p class="eyebrow">Cómo trabajar</p><h2>De los cálculos a la interpretación financiera</h2><ol><li>Identifica el régimen de interés y las variables del ejercicio.</li><li>Calcula interés simple y compuesto con valores editables.</li><li>Convierte tasas nominales, efectivas y períodos comerciales.</li><li>Contrasta escenarios y copia fórmulas para Excel.</li><li>Interpreta un cronograma de amortización complementario.</li></ol></div><div class="audio-pista compact-audio"><strong>Regla del laboratorio</strong><p>Trabaja con los ejemplos de la PPT y escenarios didácticos modificables. Año comercial de 360 días.</p></div></div>
+<div class="audit-lab">
+<section class="mission-panel" id="missionPanel"></section>
+<aside aria-live="polite" class="audit-side-panel" id="auditSidePanel"></aside>
+</div>
+<section class="trace-section" hidden="" id="traceSection"><p class="eyebrow">Cadena de decisiones</p><h2>De la información al plan de tesorería</h2><div class="trace-chain" id="traceChain"></div></section>
+<section aria-live="polite" class="executive-report" id="simExecutiveReport"></section>
+<div class="section-footer"><button class="btn secondary" data-go="conceptos">← Conceptos</button><button class="btn primary" data-go="comprobacion">Ir a la Comprobación →</button></div>
+</section>
+
+<section aria-labelledby="quizTitle" class="section" hidden="" id="comprobacion">
+<div class="section-head">
+<div><p class="eyebrow">Comprobación formativa</p><h1 id="quizTitle">Seis preguntas de aplicación</h1><p>Seis preguntas aleatorias, dos intentos, Ruta correcta y explicación de resultados correctos e incorrectos.</p></div>
+<div class="badge"><strong id="quizProgress">0/6</strong><span>resueltas</span></div>
+</div>
+<div class="quiz-shell" id="quizShell"></div>
+<div class="section-footer"><button class="btn secondary" data-go="comprobacion">Ir a Comprobación →</button><button class="btn primary" data-go="recursos">Consultar recursos →</button></div>
+</section>
+<section aria-labelledby="resTitle" class="section" hidden="" id="recursos">
+<div class="section-head">
+<div><p class="eyebrow">Biblioteca de la sesión</p><h1 id="resTitle">Todos los recursos de Conversión de Tasas y Cronogramas de Pagos</h1><p>Video principal, tres microvideos, podcast íntegro, infografía, PPT de 9 diapositivas, artículo y Excel formulado.</p></div>
+<div class="badge"><strong>9</strong><span>recursos</span></div>
+</div>
+<div class="resource-grid" id="resourceGrid"></div>
+<div class="section-footer"><button class="btn secondary" data-go="comprobacion">← Comprobación</button><button class="btn primary" data-go="cierre">Cerrar la ruta →</button></div>
+</section>
+<section aria-labelledby="closeTitle" class="section" hidden="" id="cierre">
+<div class="section-head"><div><p class="eyebrow">Cierre del recorrido</p><h1 id="closeTitle">Interpretar antes de comprometer fondos</h1><p>Contrasta tu respuesta inicial con las fórmulas y escenarios del laboratorio.</p></div></div>
+<article class="opening-card closing-opening-card"><div><p class="eyebrow">Volvamos a la pregunta inicial</p><h2>¿Por qué una misma tasa puede implicar diferentes montos?</h2><p>Comprueba tu razonamiento inicial a la luz de las decisiones de tesorería.</p></div><div class="intro-question" id="closingIntroQuestion"></div></article>
+<button aria-label="Ampliar conclusiones de Conversión de Tasas y Cronogramas de Pagos" class="section-ppt-cue closing-ppt-cue" data-section-slide="assets/ppt/slide-08.jpg" type="button"><img alt="Síntesis de Conversión de Tasas y Cronogramas de Pagos" src="assets/ppt/slide-08.jpg"/><span><strong>PPT de síntesis · Conclusiones de Conversión de Tasas y Cronogramas de Pagos</strong><small>Toca para ampliar.</small></span></button><div aria-label="Controles de lectura de la diapositiva de síntesis" class="inline-slide-tools compact" style="max-width:980px;margin:-.5rem auto 1.15rem">
+<button data-ppt-index="7" data-section-slide-speech="read" type="button">▶ Leer</button>
+<button data-ppt-index="7" data-section-slide-speech="explain" type="button">💡 Explicar</button>
+<button data-speech="pause" type="button">Ⅱ</button>
+<button data-speech="resume" type="button">↻</button>
+<button data-speech="stop" type="button">■</button>
+</div><article class="general-conclusion"><p class="eyebrow">Conclusión general</p><h2>Tasa, plazo y capitalización determinan el resultado.</h2><p>Principal y períodos → régimen de interés → tasa equivalente → interpretación del saldo → decisión sustentada.</p></article>
+<div class="closing-grid">
+<article class="report-card"><h2>Resumen de tu recorrido</h2><div id="reportStats"></div><div class="report-actions"><button class="btn secondary" id="downloadReport">↓ Descargar resumen</button><button class="btn secondary" id="printReport">⎙ Imprimir / PDF</button></div></article>
+<article class="reflection-card"><h2>Ticket de salida</h2><p>Explica por qué S/ 900 y S/ 970.26 son resultados distintos y qué datos faltan para construir cuotas reales.</p><textarea id="reflection" placeholder="Escribe aquí tu análisis..." rows="8"></textarea><button class="btn primary" id="saveReflection">Guardar reflexión</button><div class="saved-note" hidden="" id="reflectionSaved">✓ Reflexión guardada en este equipo.</div></article>
+</div>
+<div class="final-rule">Regla de cierre: comparar tasas exige conocer unidades, capitalización, plazos y diferencias entre acumulación y amortización.</div>
+<footer class="program-footer"><img alt="Instituto Peruano de Negocios" src="recursos/imagenes/logo-ipn.png"/><div><strong>Mg. Ricardo Puccio Alvarado</strong><span>Asistente de Tesorería · Sesión 2</span></div></footer>
+</section>
+</main>
+</div>
+<dialog aria-labelledby="conceptModalTitle" class="modal" id="conceptModal">
+<div class="modal-shell concept-shell">
+<header class="modal-header"><div><span class="modal-kicker" id="conceptModalKicker"></span><h2 id="conceptModalTitle"></h2></div><button aria-label="Cerrar" class="modal-close" data-close="conceptModal">×</button></header>
+<div class="modal-scroll" id="conceptModalBody"></div>
+<footer class="modal-footer"><button class="btn secondary" data-glossary-open="Interés compuesto" title="Consultar glosario de tasas" type="button">📖 Glosario</button><div class="speech-controls"><button data-modal-speech="read">▶ Leer</button><button data-modal-speech="explain">💡 Explicar</button><button data-speech="pause">Ⅱ Pausar</button><button data-speech="resume">↻ Continuar</button><button data-speech="stop">■ Detener</button></div><div class="modal-nav"><button id="prevConcept">← Anterior</button><span id="conceptCounter"></span><button id="nextConcept">Siguiente →</button></div></footer>
+</div>
+</dialog>
+<dialog aria-labelledby="caseTitle" class="modal" id="caseModal">
+<div class="modal-shell compact-shell"><header class="modal-header"><div><span class="modal-kicker" title="Expediente de Tesorería">Caso transversal</span><h2 id="caseTitle">Ejercicios de tasas · Sesión 2</h2></div><button class="modal-close" data-close="caseModal">×</button></header><div class="modal-scroll" id="caseBody"></div></div>
+</dialog>
+<dialog aria-labelledby="resourceTitle" class="modal resource-modal" id="resourceModal">
+<div class="modal-shell resource-shell" id="resourceShell">
+<header class="modal-header"><div><span class="modal-kicker" id="resourceType"></span><h2 id="resourceTitle"></h2></div><div class="header-actions"><button id="resourceFull" title="Pantalla completa">⛶</button><button class="modal-close" data-close="resourceModal">×</button></div></header>
+<div class="resource-body" id="resourceBody"></div>
+<footer class="modal-footer resource-footer" id="resourceFooter"></footer>
+</div>
+</dialog>
+<dialog aria-label="Vista ampliada" class="modal image-modal" id="imageModal">
+<div class="image-shell"><button class="modal-close image-close" data-close="imageModal">×</button><img alt="" id="imageModalImg"/></div>
+</dialog>
+<div aria-label="Reproductor flotante" class="floating-player" hidden="" id="floatingPlayer">
+<div class="float-header" id="floatHandle"><div><span>VIDEO</span><strong id="floatTitle">Video principal</strong></div><div class="float-actions"><button id="floatSize" title="Cambiar tamaño">⇵</button><button id="floatMin" title="Minimizar">—</button><button id="floatClose" title="Cerrar">×</button></div></div>
+<div class="float-body"><video controls="" id="floatVideo" preload="metadata"></video></div>
+</div>
+<script src="data.js"></script>
+<script src="resource_texts.js"></script>
+<script src="exportaciones.js"></script>
+<script src="app.js"></script>
+<script src="glosario.js"></script>
+</body>
+</html>

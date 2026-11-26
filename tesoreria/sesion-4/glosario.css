@@ -1,0 +1,35 @@
+/* Solo suplemento del glosario; styles.css original no se modifica */
+.financial-gloss-panel[hidden]{display:none!important}
+.financial-gloss-panel{position:fixed;z-index:999999;right:16px;top:76px;width:min(430px,calc(100vw - 25px));height:min(690px,calc(100dvh - 96px));border:1px solid #b9cfd8;border-radius:15px;background:#fff;color:#16364a;box-shadow:0 20px 70px #08283e66;display:flex;flex-direction:column;overflow:hidden;font-family:system-ui,Arial,sans-serif;font-size:14px}
+.financial-gloss-head{background:#123d5b;color:#fff;padding:13px 16px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.financial-gloss-head span{display:block;font-size:9px;letter-spacing:.09em;color:#d3efff}.financial-gloss-head strong{font-size:16px}
+.financial-gloss-close{background:#ffffff20;border:1px solid #ffffff66;border-radius:8px;color:#fff;min-width:35px;min-height:35px;font-size:23px;cursor:pointer}
+.financial-gloss-nav{display:flex;gap:6px;flex-wrap:wrap;overflow-y:auto;max-height:120px;padding:11px;background:#f1f6f8;border-bottom:1px solid #d5e1e7}
+.financial-term-btn{font-size:12px;background:#fff;border:1px solid #bed4df;color:#16445d;border-radius:99px;padding:7px 10px;cursor:pointer;min-height:31px}
+.financial-term-btn.active{background:#08688a;border-color:#08688a;color:#fff}
+.financial-gloss-details{overflow-y:auto;flex:1;padding:15px 18px;font-size:14px;line-height:1.5}
+.financial-gloss-details h3{font-size:18px;margin:0 0 12px;color:#154660}
+.financial-gloss-details>div{border-left:3px solid #2b9caa;margin:0 0 14px;padding:4px 0 5px 12px}
+.financial-gloss-details strong{font-size:13px;color:#0e536f}.financial-gloss-details p{margin:.3rem 0 0;color:#284153}
+.glossary-context-strip{display:flex;flex-wrap:wrap;align-items:center;gap:7px;padding:10px 12px;margin:9px 0 15px;background:#edf7f9;border:1px solid #b3dce5;border-radius:10px;font-size:13px;color:#16435b}
+.glossary-context-strip strong{font-size:12px;margin-right:3px}.glossary-context-strip button{border:1px solid #67b7c8;background:#fff;color:#0b5a76;padding:6px 10px;border-radius:20px;cursor:pointer;font-weight:600;min-height:32px}
+.glossary-context-strip button:hover{background:#d8f1f4}
+@media(max-width:640px){.financial-gloss-panel{top:54px;right:8px;width:calc(100vw - 16px);height:calc(100dvh - 66px)}.financial-gloss-details{font-size:13px}.financial-gloss-head strong{font-size:15px}}
+
+/* Laboratorio Semana 14: explicaciones e interpretación, sin tocar styles.css. */
+.app-shell:fullscreen .financial-gloss-panel,.app-shell:fullscreen .financial-gloss-panel:not([hidden]){position:fixed!important;top:72px!important;right:16px!important;z-index:2147483000!important;max-height:calc(100dvh - 90px)!important;visibility:visible!important;display:flex!important}
+body.presentation-mode .app-shell .financial-gloss-panel{position:fixed!important;z-index:2147483000!important}
+.financial-gloss-panel{color-scheme:light;isolation:isolate}
+.alpha-guide,.qual-practice,.alpha-help,.alpha-comparison{border:1px solid #b5d9e5;border-radius:14px;background:#f5fbfd;padding:16px;margin:14px 0;line-height:1.55;color:#173b50}
+.alpha-guide h3,.qual-practice h3,.alpha-comparison h3{color:#124c68;margin:0 0 8px;font-size:1.05rem}
+.alpha-guide ol{padding-left:1.45rem;margin:.6rem 0}.alpha-guide li{margin:.5rem 0}.alpha-guide p,.qual-practice p{margin:.55rem 0}
+.alpha-table-wrap{max-width:100%;overflow-x:auto;margin:.8rem 0}.alpha-guide-table{border-collapse:collapse;width:100%;font-size:.86rem;background:white;min-width:460px}.alpha-guide-table th,.alpha-guide-table td{padding:9px 10px;border:1px solid #cbdfe7;text-align:left;vertical-align:top}.alpha-guide-table thead th{background:#123d5b;color:white}.alpha-highlight{background:#e0f3eb}
+.alpha-help>summary,.alpha-results details>summary,.interpretation-question details>summary{cursor:pointer;font-weight:700;color:#0e5979;padding:5px 0}
+.alpha-item-list{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0}.alpha-item{display:flex;align-items:center;gap:8px;background:#eef7fb;border:1px solid #bedae5;border-radius:9px;padding:8px 10px;font-size:.9rem}.alpha-item input,.alpha-reverse-option input{width:18px;height:18px;flex-shrink:0}
+.alpha-reverse-option{display:flex;align-items:center;gap:10px;padding:12px;margin:10px 0;border-radius:10px;background:#e5f5ec;border:1px solid #8bc7a8}.alpha-reverse-option small{display:block;font-size:.8rem;font-weight:400}
+.alpha-comparison-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.alpha-comparison-cards>div{background:white;padding:13px;border:1px solid #bbdbe5;border-radius:12px}.alpha-comparison-cards span{display:block;font-size:.8rem}.alpha-comparison-cards strong{display:block;font-size:2rem;color:#105573}.alpha-comparison-cards p{font-size:.9rem;margin:.2rem 0}
+.qual-sample-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.qual-sample-grid article{background:white;border:1px solid #cbdfe8;border-radius:10px;padding:12px;min-width:0}.qual-sample-grid article>span{font-weight:700;font-size:.78rem;color:#0d5e77}.qual-sample-grid blockquote{font-size:.93rem;line-height:1.45;border-left:3px solid #42aabc;padding-left:10px;margin:10px 0}.qual-sample-grid p{font-size:.85rem;line-height:1.45}
+.interpretation-workshop .interpretation-evidence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 20px}.interpretation-evidence>div{border:1px solid #b7d7e3;border-radius:12px;background:#f2fafc;padding:12px;min-width:0}.interpretation-evidence span,.interpretation-evidence small{display:block;font-size:.82rem}.interpretation-evidence strong{display:block;font-size:1.25rem;margin:4px 0;color:#125678}
+.interpretation-question{margin:12px 0;padding:15px;background:#fff;border:1px solid #d0e0e7;border-radius:12px}.interpretation-question label{font-size:1rem;color:#123d5b}.interpretation-question textarea{width:100%;min-height:90px;resize:vertical;margin:6px 0 8px;padding:10px 12px;border:1px solid #abc9d8;border-radius:9px;font:inherit;color:#17374d;background:white;box-sizing:border-box}.interpretation-question details{border-top:1px solid #e1eaf0;margin-top:5px;padding-top:7px}.interpretation-question details p{font-size:.92rem}
+@media(max-width:800px){.qual-sample-grid{grid-template-columns:1fr}.alpha-comparison-cards,.interpretation-workshop .interpretation-evidence{grid-template-columns:1fr}}
+@media(max-width:640px){.app-shell:fullscreen .financial-gloss-panel{top:58px!important;right:8px!important;max-height:calc(100dvh - 72px)!important;width:calc(100vw - 16px)!important}.alpha-guide,.qual-practice,.alpha-help,.alpha-comparison{padding:12px}.alpha-guide-table{font-size:.78rem}}

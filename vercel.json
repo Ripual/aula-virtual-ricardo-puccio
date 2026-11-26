@@ -2,12 +2,32 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": false,
   "trailingSlash": true,
+  "proxy": {
+    "entrypoint": "proxy.mjs",
+    "matcher": [
+      "/sesion-1/:path*",
+      "/sesion-2/:path*",
+      "/sesion-3/:path*",
+      "/sesion-4/:path*",
+      "/sesion-5/:path*",
+      "/tesoreria/:path*",
+      "/api/acceso",
+      "/api/estado-acceso",
+      "/api/salir"
+    ]
+  },
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        {"key": "X-Content-Type-Options", "value": "nosniff"},
-        {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"}
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
       ]
     }
   ]
